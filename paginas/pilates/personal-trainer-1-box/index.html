@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Personal Trainer 1 Box en Bilbao. Página de ejemplo con reserva online.">
+<title>Personal Trainer 1 Box — Bilbao</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:#fff;color:#171717}
+a{color:inherit;text-decoration:none}.wrap{width:min(100% - 40px,1100px);margin-inline:auto}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid #e5e5e5;z-index:10}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:72px}
+.logo{font-family:'Big Shoulders Display',sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(18px,3vw,28px);letter-spacing:-.02em}
+.logo i{display:inline-block;width:10px;height:10px;background:#dc2626;margin-left:4px}
+.btn{display:inline-block;background:#dc2626;color:#fff;font-weight:800;padding:14px 22px;border:0;cursor:pointer;min-height:48px}
+.btn:hover{background:#b91c1c}.btn.dark{background:#0a0a0a}
+.hero{background:#0a0a0a;color:#fff;padding:84px 0}
+.hero .kicker{color:#f87171;font-weight:800;text-transform:uppercase;letter-spacing:.14em;font-size:13px}
+.hero h1{font-family:'Big Shoulders Display',sans-serif;font-size:clamp(42px,8vw,84px);line-height:.95;text-transform:uppercase;margin:14px 0}
+.hero p{color:#d4d4d4;max-width:620px;font-size:18px;line-height:1.55}
+.hero .actions{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap}
+section{padding:72px 0}h2{font-family:'Big Shoulders Display',sans-serif;font-size:clamp(32px,5vw,52px);text-transform:uppercase;line-height:1}
+.sub{color:#525252;margin:12px 0 32px;max-width:640px;line-height:1.55}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{border:1px solid #e5e5e5;padding:24px;background:#fff}
+.card h3{font-size:19px;margin-bottom:8px}.card p{color:#525252;line-height:1.5}
+.price{color:#dc2626;font-weight:900;margin-top:16px;text-transform:uppercase}
+.demo-note{background:#fafafa;border-left:4px solid #dc2626;padding:14px 18px;color:#404040;line-height:1.5}
+form{display:grid;gap:14px;max-width:640px}label{font-weight:700;font-size:14px}
+input,select,textarea{width:100%;padding:14px;border:1px solid #d4d4d4;font:inherit;min-height:48px;background:#fff}
+.offer{background:#dc2626;color:#fff}.offer p{color:#fee2e2}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:28px}
+.plan{background:#fff;color:#171717;padding:26px}.plan .amount{font-family:'Big Shoulders Display',sans-serif;font-size:52px;font-weight:900}
+.plan ul{margin:14px 0 0 18px;line-height:1.7;color:#404040}
+footer{background:#0a0a0a;color:#a3a3a3;padding:44px 0;line-height:1.8}
+footer a{color:#fff;font-weight:700}.ok{display:none;background:#f0fdf4;border:1px solid #86efac;padding:16px;line-height:1.5}
+@media(max-width:640px){section{padding:52px 0}.hero{padding:60px 0}.nav .btn{padding:12px 14px}}
+</style></head><body>
+<header><div class="wrap nav"><a class="logo" href="#inicio">Personal Trainer 1 Box<i></i></a>
+<a class="btn" href="#reserva">Reservar clase</a></div></header>
+<main id="inicio">
+<div class="hero"><div class="wrap"><p class="kicker">Bilbao</p><h1>Muévete, respira, repite</h1>
+<p>Así se vería la página de Personal Trainer 1 Box: tus servicios, tu marca y la reserva online en un solo sitio, sin depender solo de Instagram o del teléfono.</p>
+<div class="actions"><a class="btn" href="#reserva">Reservar clase</a><a class="btn dark" href="#servicios">Ver servicios</a></div>
+</div></div>
+<section id="servicios"><div class="wrap"><h2>Servicios</h2>
+<p class="sub">Ejemplos editables: pondríamos tus servicios y precios reales.</p>
+<div class="grid"><article class="card"><h3>Pilates en grupo</h3><p>Grupos reducidos con plazas limitadas.</p><p class="price">desde 12 €/clase</p></article><article class="card"><h3>Yoga</h3><p>Sesiones para todos los niveles.</p><p class="price">desde 10 €/clase</p></article><article class="card"><h3>Entrenamiento personal</h3><p>Plan individual con tu entrenador.</p><p class="price">desde 25 €/sesión</p></article><article class="card"><h3>Bono mensual</h3><p>Clases ilimitadas o por sesiones.</p><p class="price">desde 45 €/mes</p></article></div></div></section>
+<section id="reserva" style="background:#fafafa"><div class="wrap"><h2>Reserva tu clase</h2>
+<p class="sub">Formulario de demostración.</p>
+<form id="f"><div><label>Nombre</label><input required name="nombre" autocomplete="name"></div>
+<div><label>Teléfono o correo</label><input required name="contacto"></div>
+<div><label>Servicio</label><select name="servicio"><option>Pilates en grupo</option><option>Yoga</option><option>Entrenamiento personal</option><option>Bono mensual</option></select></div>
+<div><label>Fecha preferida</label><input type="date" name="fecha"></div>
+<div><label>Mensaje</label><textarea name="mensaje" rows="3"></textarea></div>
+<button class="btn" type="submit">Enviar solicitud</button>
+<p class="ok" id="ok">Esto es una demo: no se ha enviado ni guardado nada. En tu página real, esta solicitud llegaría a tu panel y a tu WhatsApp.</p>
+</form></div></section>
+<section class="offer"><div class="wrap"><h2>¿Quieres esta página para Personal Trainer 1 Box?</h2>
+<p class="sub" style="color:#fee2e2">Precio fundador para los 10 primeros negocios, durante 12 meses. Instalación incluida a cambio de tu opinión. Sin permanencia.</p>
+<div class="plans">
+<div class="plan"><h3>Esencial</h3><p class="amount">15 €<small>/mes + IVA</small></p>
+<ul><li>Página con tu marca</li><li>Reserva online</li><li>Clientes y agenda</li></ul></div>
+<div class="plan"><h3>Pro</h3><p class="amount">20 €<small>/mes + IVA</small></p>
+<ul><li>Todo lo de Esencial</li><li>Ventas y facturas</li><li>Cupones y reseñas</li><li>Equipo y horarios</li></ul></div>
+</div>
+<p style="margin-top:26px">Habla con Adri:
+<a href="https://wa.me/34678026291" style="font-weight:900;text-decoration:underline">WhatsApp 678 026 291</a> ·
+<a href="mailto:adrianalvareztaboada23@gmail.com" style="font-weight:900;text-decoration:underline">adrianalvareztaboada23@gmail.com</a> ·
+<a href="https://www.instagram.com/mixter.minne/" style="font-weight:900;text-decoration:underline">Instagram @mixter.minne</a></p>
+</div></section></main>
+<footer><div class="wrap"><p><strong style="color:#fff">Personal Trainer 1 Box</strong> · Bilbao</p>
+<p>Página de ejemplo preparada para enseñar cómo quedaría tu web. Servicios y precios de muestra, editables.</p>
+<p>Contacto de la demo: <a href="https://wa.me/34678026291">678 026 291</a> · <a href="https://www.instagram.com/mixter.minne/">@mixter.minne</a></p>
+</div></footer>
+<script>document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block';});</script>
+</body></html>
